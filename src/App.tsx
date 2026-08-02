@@ -14,6 +14,7 @@ import Experience from "./components/resume/forms/Experience/Experience";
 import Projects from "./components/resume/forms/Proj/Projects";
 import Education from "./components/resume/forms/Education/Education";
 import { Certification } from "./components/resume/forms/Certifications/Certification";
+import "./App.css";
 
 type Step =
   | "header"
